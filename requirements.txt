@@ -1,0 +1,7 @@
+# Pinned for Python 3.9 on Intel macOS (x86_64), which has no wheels for the
+# newest cryptography. snowflake-connector-python 3.12.x works with
+# cryptography 42, which ships a prebuilt wheel -> no Rust build needed.
+snowflake-connector-python==3.12.3
+cryptography==42.0.8
+faker
+python-dotenv
